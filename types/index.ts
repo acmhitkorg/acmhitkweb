@@ -21,6 +21,7 @@ export interface TeamMember {
 }
 
 export interface Event {
+	showBanner?: boolean;
 	title: string;
 	date: string;
 	displayDate?: string;

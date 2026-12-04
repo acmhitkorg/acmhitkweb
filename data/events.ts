@@ -1,6 +1,81 @@
 import { Event } from '@/types';
 
 export const upcomingEvents: Event[] = [
+	{
+		title: 'Upcoming Event Placeholder',
+		showBanner: false,
+		date: '2026-12-20',
+		displayDate: '20th December 2026',
+		//registration_link: 'https://forms.gle/placeholder',
+		registration_deadline: '2026-12-19T23:59:00+05:30',
+		time: '12:00 PM onwards',
+		location: 'Heritage Institute of Technology',
+		type: 'Workshop',
+		cardDescription:
+			'Placeholder for an upcoming ACM HITK Student Chapter event. Details will be updated soon.',
+		description: '<p>Details for this upcoming event will be announced soon. Stay tuned!</p>',
+		status: 'open',
+		speaker: 'TBA',
+		session: '2026-27',
+		bannerImages: ['/placeholder.svg'],
+	},
+];
+
+export const pastEvents: Event[] = [
+	// 2026-27 Events
+	{
+		title: '"When Does Rounding Randomness Preserve Correctness of an Algorithm?"',
+		date: '2026-11-05',
+		displayDate: '5th November 2026',
+		time: '03:00 PM onwards',
+		location: 'ICT 312',
+		type: 'Technical Session',
+		cardDescription:
+			'A technical session exploring the mathematical foundations of randomized algorithms, the challenges of finite-precision computation, and the verification of algorithmic correctness in practical implementations.',
+		description: `
+        <p><strong>"When Does Rounding Randomness Preserve Correctness of an Algorithm?"</strong></p>
+        <p>The Heritage Institute of Technology ACM Student Chapter presents an insightful technical session exploring the correctness of randomized algorithms, finite-precision implementations, and the mathematical foundations behind reliable computational systems.</p>
+        <p><strong>Speaker:</strong> Aranya Kumar Bal<br />
+           PhD Scholar, ACMU Indian Statistical Unit (ISI), Kolkata<br />
+        <p><strong>Date:</strong> 5th November 2026<br />
+           <strong>Time:</strong> 03:00 PM onwards<br />
+           <strong>Venue:</strong> ICT 312, Heritage Institute of Technology</p>
+        <p>This session will explore how randomized algorithms behave in finite-precision systems, examining the challenges of numerical rounding, correctness guarantees, and sufficient precision for reliable real-world implementations.</p>
+    `,
+		status: 'closed',
+    attendees: 32,
+		speaker: 'Aranya Kumar Bal',
+		session: '2026-27',
+		bannerImages: ['/Events/webp/Aranya-Kumar-Bal-Event.webp'],
+	},
+
+	{
+		title: 'From Prompts to Intelligence - The Art of Prompt Engineering with Generative AI',
+		date: '2026-11-04',
+		displayDate: '4th November 2026',
+    registration_link: 'https://forms.gle/73MvqDbaMYTEpP8NA',
+    registration_deadline: '2026-11-03T11:59:00+05:30',
+		time: '03:00 PM onwards',
+		location: 'CME 108',
+		type: 'Industry Interaction Session',
+		cardDescription:
+			'An industry interaction session exploring the art of Prompt Engineering in Generative AI, featuring practical insights into Generative AI, NLP, Agentic AI, and Computer Vision.',
+		description: `
+        <p><strong>From Prompts to Intelligence - The Art of Prompt Engineering with Generative AI</strong></p>
+        <p>The Heritage Institute of Technology ACM Student Chapter presents an engaging industry interaction session aimed at bridging academic learning with real-world engineering practices, fostering innovation and exploring emerging technological advancements.</p>
+        <p><strong>Speaker:</strong> Indranath Chatterjee<br />
+           Manager, AI-ML at Cognizant<br />
+        <p><strong>Date:</strong> 4th November 2026<br />
+           <strong>Time:</strong> 03:00 PM onwards<br />
+           <strong>Venue:</strong> CME 108, Heritage Institute of Technology</p>
+        <p>The session aims to provide students with industry insights, practical perspectives, and a deeper understanding of how emerging technologies come together to build innovative real-world solutions.</p>
+    `,
+		status: 'closed',
+    attendees: 64,
+		speaker: 'Indranath Chatterjee',
+		session: '2026-27',
+		bannerImages: ['/Events/webp/Indranath-Chatterjee-Event.webp'],
+	},
 
   {
     title: 'Engineering Real-World Systems — From Hardware to AI to Software',
@@ -24,8 +99,8 @@ export const upcomingEvents: Event[] = [
            <strong>Venue:</strong> CME 108, Heritage Institute of Technology</p>
         <p>This session will explore real-world engineering systems and the integration of IoT, hardware, robotics, AI, and software.</p>
     `,
-    status: 'open',
-    //attendees: 0,
+    status: 'closed',
+    attendees: 292,
     speaker: 'Arijit Das',
     bannerImages: ['/Events/webp/Engineering-Real-World-Systems.webp'],
   },
@@ -107,12 +182,13 @@ Designed as a high-energy Computer Science showdown, Brainstorm pushes participa
     </p>
   </div>
 </div>`,
-		status: 'open',
+		status: 'closed',
 		attendees: 0,
 		prizepool: 10000,
 		price_currency: 'INR',
 		bannerImages: ['/Events/webp/Brainstorm-2026.webp'],
 	},
+
 	{
 		title: 'TechTussle',
 		date: '2026-03-14',
@@ -191,7 +267,7 @@ TechTussle is a high-energy technology debate competition where participants cla
     </p>
   </div>
 </div>`,
-		status: 'open',
+		status: 'closed',
 		attendees: 0,
 		prizepool: 8000,
 		price_currency: 'INR',
@@ -294,7 +370,7 @@ Supported by <strong>ACM India under the Activity-Based Funding (ABF) scheme</st
 `,
 		cardDescription:
 			'A flagship inter-college fest by ACM HITK, celebrating creativity, computation, and collaboration. Featuring an inspiring ACM India Eminent Speaker Session and SparkTank, a thrilling idea-pitching challenge that transforms bold visions into real-world innovation.',
-		status: 'open',
+		status: 'closed',
 		prizepool: 14000,
 		price_currency: 'INR',
 		bannerImages: ['/Events/webp/Innovista.webp', '/Events/webp/Ideapolis.webp'],
@@ -306,9 +382,7 @@ Supported by <strong>ACM India under the Activity-Based Funding (ABF) scheme</st
 			{ name: 'Ideapolis PPT Template', url: '/attachments/Ideapolis-PPT-Template.pptx' },
 		],
 	},
-];
 
-export const pastEvents: Event[] = [
 	// 2025 Events
 	{
 		title: 'Turning the Keyboard into a Musical Instrument',

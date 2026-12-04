@@ -26,7 +26,7 @@ export function UpcomingEventBanner({ event }: { event: Event }) {
 
 	useEffect(() => {
 		const dismissedBanner = localStorage.getItem(`banner-dismissed`);
-		if (event && event.date && event.date > new Date().toISOString()) {
+		if (event && event.showBanner !== false && event.date && event.date > new Date().toISOString()) {
 			if (dismissedBanner === 'true') {
 				setIsVisible(false);
 				setBannerVisible(false);
